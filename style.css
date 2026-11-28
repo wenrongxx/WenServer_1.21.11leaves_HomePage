@@ -358,7 +358,7 @@ footer {
   background: linear-gradient(120deg, rgba(167,139,250,.18), rgba(21,29,39,.95));
   box-shadow: 0 0 0 3px rgba(167,139,250,.12);
 }
-.phone-text { flex: 1 1 22rem; }
+.phone-text { flex: 1 1 auto; min-width: 260px; }
 .phone-text .kicker {
   color: var(--phone, #a78bfa);
   font-size: 0.72rem; letter-spacing: 0.14em;
@@ -404,6 +404,7 @@ footer {
   .cta-row { width: 100%; }
   .btn-qq, .btn-wiki, .btn-mon { width: 100%; justify-content: center; }
   .wiki-inner, .mon-inner, .phone-inner { flex-direction: column; align-items: flex-start; padding: 1rem; }
+  .phone-text { min-width: 0; }
   .btn-wiki.lg, .btn-qq.lg, .btn-mon, .btn-phone { width: 100%; text-align: center; }
   .cards { grid-template-columns: 1fr; }
   .section { padding: 1.6rem 0.9rem; }
