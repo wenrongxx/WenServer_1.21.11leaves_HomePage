@@ -369,15 +369,7 @@ footer {
   font-size: 1.3rem; margin: 0.15rem 0 0.2rem;
 }
 .phone-text p { margin: 0 0 0.35rem; color: #c9d2da; font-size: 0.9rem; }
-.phone-text .phone-warn {
-  margin-top: 0.5rem;
-  color: #f0d58a;
-  font-size: 0.85rem;
-  background: rgba(240,200,90,.10);
-  border-left: 3px solid #f0c85a;
-  border-radius: 6px;
-  padding: 0.45rem 0.65rem;
-}
+
 .phone-text code {
   background: rgba(255,255,255,.08);
   padding: 0.05rem 0.3rem;
